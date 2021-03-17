@@ -1,4 +1,4 @@
-
+```
 fabric:
   cas:
   - "ca1.org0.example.com"
@@ -21,3 +21,4 @@ fabric:
   netname: "org0"
   ### set the extra optins for docker run command
   # container_options: "--restart=always --log-opt max-size=10m --log-opt max-file=3"
+```
